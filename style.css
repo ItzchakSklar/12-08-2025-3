@@ -1,0 +1,35 @@
+#container {
+    padding: 0;
+    margin: 0;
+    background-color: aqua;
+
+}
+
+header {
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+main{
+    max-width: 700px;
+    margin: 0 auto;
+}
+.grid{
+    display: grid;                
+    gap: 20px;         
+}
+.allcard{
+    margin: 0;
+    padding: 0;
+}
+.card{
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    border: 1px solid black;
+}
+
+input[type="checkbox"]:checked + .card{
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+}
